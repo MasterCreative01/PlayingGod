@@ -1,0 +1,1 @@
+Put sounds in the write order, make sure that not more than one sound plays at the same time.

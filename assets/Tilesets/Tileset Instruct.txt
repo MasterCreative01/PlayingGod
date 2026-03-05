@@ -1,0 +1,1 @@
+Resize all objects to fit the program, if there are more than one tile in the file, then instead of resizing use them as smaller tiles used randomly.

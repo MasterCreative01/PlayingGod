@@ -1,0 +1,1 @@
+Each frame of the animation is 90x90 pixels large. They are all walking right so when the tribe moves to the left the animation needs to be flipped using pygame.transform.flip(). the name of the spritesheet designates to the color the corosponding tribe it.

@@ -1,0 +1,1 @@
+there is no animation it's a 180x180 pixels large Image, resize to fit if needed. The name of the sprite sheet designates to the color the corosponding tribe it.
